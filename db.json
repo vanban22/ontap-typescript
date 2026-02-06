@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Học React",
+      "dueDate": "2025-03-01",
+      "priority": "high",
+      "status": false
+    },
+    {
+      "id": 2,
+      "title": "Viết báo cáo",
+      "dueDate": "2025-03-05",
+      "priority": "medium",
+      "status": true
+    },
+    {
+      "id": 3,
+      "title": "Viết báo cáo",
+      "dueDate": "2025-03-05",
+      "priority": "medium",
+      "status": false
+    },
+    {
+      "title": "ffff123",
+      "dueDate": "2026-02-05",
+      "priority": "low",
+      "status": true,
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@gmail.com",
+      "password": "$2a$10$RpM2bWkRcZ5vYieQRJEgeOMZnrwkHEdvJ7ig.xQc1UD/xLdaUv0eW",
+      "name": "admin",
+      "id": 1
+    }
+  ]
+}
